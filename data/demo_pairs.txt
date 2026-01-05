@@ -1,0 +1,2 @@
+# label img1 img2
+# Use tools/make_demo_pack.py to generate this file.
